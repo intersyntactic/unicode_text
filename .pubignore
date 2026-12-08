@@ -2,9 +2,14 @@
 .dart_tool/
 pubspec.lock
 
-# The UCD files the tables are generated from and the conformance test reads;
-# the archive carries the generated tables and Unicode's license only.
-third_party/unicode/18.0.0/
+# The UCD files the tables are generated from stay out of the archive. The two
+# test files the conformance test reads go in, so the package's tests run from
+# pub-cache.
+third_party/unicode/18.0.0/*
+!third_party/unicode/18.0.0/NormalizationTest.txt
+!third_party/unicode/18.0.0/auxiliary/
+third_party/unicode/18.0.0/auxiliary/*
+!third_party/unicode/18.0.0/auxiliary/GraphemeBreakTest.txt
 
 # The generators read the UCD files above, so they only run from a clone.
 tools/

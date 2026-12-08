@@ -1,3 +1,8 @@
+## 0.1.1
+
+- The package now carries `NormalizationTest.txt` and `GraphemeBreakTest.txt`,
+  so its conformance tests run from pub-cache as well as from a clone.
+
 ## 0.1.0
 
 - `graphemeClusters` and `graphemeClusterCount`: UAX #29 default grapheme
