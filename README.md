@@ -41,11 +41,11 @@ package, never a minor one.
 ## Checked against Unicode's own tests
 
 `test/unicode_conformance_test.dart` runs every line of Unicode's
-`GraphemeBreakTest.txt` and `NormalizationTest.txt`. Those files, and the
-data the tables are generated from, are in `third_party/unicode/18.0.0/` in
-the repository; they are left out of the published package, as are the
-generators in `tools/`, so the conformance test and the generators run from
-a clone.
+`GraphemeBreakTest.txt` and `NormalizationTest.txt`, which the published
+package carries in `third_party/unicode/18.0.0/`, so the test runs from
+pub-cache too. The data the tables are generated from is in the same
+directory in the repository but left out of the published package, as are
+the generators in `tools/`, so the generators run only from a clone.
 
 ## Regenerating the tables
 

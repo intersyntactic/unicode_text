@@ -2,7 +2,7 @@ name: is_unicode_text
 description: >-
   Unicode 18.0.0 text operations from its own tables: grapheme clusters by
   UAX #29's default rules, Normalization Form C, and simple lowercase.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/intersyntactic/unicode_text
 
 environment:
